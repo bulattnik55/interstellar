@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>INTERSTELLAR | Космическая одиссея</title>
+    <link rel="stylesheet" href="main.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Космический фон -->
+    <div class="space-bg">
+        <div class="stars"></div>
+        <div class="nebula"></div>
+    </div>
+
+    <!-- Навигация -->
+    <nav class="nav">
+        <div class="nav-container">
+            <div class="logo">
+                <div class="logo-icon">⟁</div>
+                <span class="logo-text">INTERSTELLAR</span>
+            </div>
+            
+            <div class="nav-menu">
+                <a href="#about" class="nav-link">О фильме</a>
+                <a href="#characters" class="nav-link">Персонажи</a>
+                <a href="#science" class="nav-link">Наука</a>
+                <a href="#trailer" class="nav-link">Трейлер</a>
+                <a href="#watch" class="nav-btn">Смотреть</a>
+            </div>
+            
+            <button class="nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Герой -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-tag">КИНЕМАТОГРАФИЧЕСКИЙ ШЕДЕВР</div>
+            <h1 class="hero-title">
+                <span>ЗА ГРАНИЦАМИ</span>
+                <span class="gradient-text">ВОЗМОЖНОГО</span>
+            </h1>
+            <p class="hero-subtitle">
+                Эпическое путешествие через пространство и время, где наука встречается с человечностью, 
+                а любовь становится единственной константой во вселенной.
+            </p>
+            <div class="hero-buttons">
+                <a href="#trailer" class="btn btn-primary">
+                    <i class="fas fa-play"></i>
+                    Смотреть трейлер
+                </a>
+                <a href="#about" class="btn btn-secondary">
+                    <i class="fas fa-arrow-down"></i>
+                    Узнать больше
+                </a>
+            </div>
+        </div>
+        
+        <div class="hero-stats">
+            <div class="stat">
+                <div class="stat-number">94%</div>
+                <div class="stat-label">Rotten Tomatoes</div>
+            </div>
+            <div class="stat">
+                <div class="stat-number">8.6</div>
+                <div class="stat-label">IMDb</div>
+            </div>
+            <div class="stat">
+                <div class="stat-number">74</div>
+                <div class="stat-label">Награды</div>
+            </div>
+            <div class="stat">
+                <div class="stat-number">169</div>
+                <div class="stat-label">Минут</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- О фильме -->
+    <section id="about" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Космическая одиссея</h2>
+                <p class="section-subtitle">Фильм, изменивший представление о научной фантастике</p>
+            </div>
+            
+            <div class="about-grid">
+                <div class="about-card">
+                    <div class="about-icon">
+                        <i class="fas fa-film"></i>
+                    </div>
+                    <h3>Режиссер</h3>
+                    <p>Кристофер Нолан — мастер сложных нарративов и визуальных эффектов</p>
+                </div>
+                
+                <div class="about-card">
+                    <div class="about-icon">
+                        <i class="fas fa-music"></i>
+                    </div>
+                    <h3>Саундтрек</h3>
+                    <p>Ханс Циммер создал музыку, ставшую неотъемлемой частью космоса</p>
+                </div>
+                
+                <div class="about-card">
+                    <div class="about-icon">
+                        <i class="fas fa-atom"></i>
+                    </div>
+                    <h3>Научная основа</h3>
+                    <p>Консультант — Кип Торн, нобелевский лауреат по физике</p>
+                </div>
+                
+                <div class="about-card">
+                    <div class="about-icon">
+                        <i class="fas fa-trophy"></i>
+                    </div>
+                    <h3>Оскар</h3>
+                    <p>Лучшие визуальные эффекты — реалистичное изображение черной дыры</p>
+                </div>
+            </div>
+            
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Сюжет</h3>
+                    <p>В недалеком будущем Земля умирает. Пылевые бури уничтожают урожаи, человечество стоит на грани вымирания. Бывший пилот NASA Купер получает шанс спасти человечество, отправившись в межзвездное путешествие через обнаруженную червоточину.</p>
+                    <p>Его задача — найти новую планету для колонизации, но цена спасения человечества — разлука с семьей и путешествие, где время течет иначе.</p>
+                </div>
+                <div class="about-image">
+                    <div class="image-frame">
+                        <img src="https://images.unsplash.com/photo-1446776653964-20c1d3a81b06?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Interstellar">
+                        <div class="image-overlay"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Персонажи -->
+    <section id="characters" class="section dark">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Экипаж "Эндюранс"</h2>
+                <p class="section-subtitle">Те, кто рискнул всем ради будущего человечества</p>
+            </div>
+            
+            <div class="characters-grid">
+                <div class="character-card">
+                    <div class="character-image">
+                        <img src="мэттью.avif">
+                    </div>
+                    <div class="character-info">
+                        <h3>Джозеф "Купер"</h3>
+                        <p class="actor">Мэттью Макконахи</p>
+                        <p class="role">Пилот, инженер, отец</p>
+                        <p class="quote">"Мы не хранители этого мира, мы лишь его прохожие."</p>
+                    </div>
+                </div>
+                
+                <div class="character-card">
+                    <div class="character-image">
+                        <img src="энн.webp" alt="Brand">
+                    </div>
+                    <div class="character-info">
+                        <h3>Амелия Бренд</h3>
+                        <p class="actor">Энн Хэтэуэй</p>
+                        <p class="role">Ученый-биолог</p>
+                        <p class="quote">"Любовь — единственное, что превосходит время и пространство."</p>
+                    </div>
+                </div>
+                
+                <div class="character-card">
+                    <div class="character-image">
+                        <img src="джес.webp" alt="Murph">
+                    </div>
+                    <div class="character-info">
+                        <h3>Мёрфи "Мёрф" Купер</h3>
+                        <p class="actor">Джессика Честейн</p>
+                        <p class="role">Ученый</p>
+                        <p class="quote">"Он вернется. Он обещал."</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Научные концепции -->
+    <section id="science" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Наука за кадром</h2>
+                <p class="section-subtitle">Реальные физические концепции в фантастическом мире</p>
+            </div>
+            
+            <div class="science-grid">
+                <div class="science-card">
+                    <div class="science-visual">
+                        <div class="wormhole"></div>
+                    </div>
+                    <div class="science-content">
+                        <h3>Червоточины</h3>
+                        <p>Теоретические туннели в пространстве-времени, соединяющие удаленные точки Вселенной. В фильме представлены в соответствии с уравнениями Эйнштейна.</p>
+                    </div>
+                </div>
+                
+                <div class="science-card">
+                    <div class="science-visual">
+                        <div class="blackhole"></div>
+                    </div>
+                    <div class="science-content">
+                        <h3>Черная дыра Гаргантюа</h3>
+                        <p>Визуализация основана на реальных расчетах. Аккреционный диск, гравитационное линзирование и замедление времени показаны с научной точностью.</p>
+                    </div>
+                </div>
+                
+                <div class="science-card">
+                    <div class="science-visual">
+                        <div class="relativity"></div>
+                    </div>
+                    <div class="science-content">
+                        <h3>Относительность времени</h3>
+                        <p>На планете Миллер, близкой к черной дыре, время течет значительно медленнее из-за гравитационного замедления — эффект предсказан общей теорией относительности.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Трейлер -->
+    <section id="trailer" class="section dark">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Погрузитесь в космос</h2>
+                <p class="section-subtitle">Посмотрите официальный трейлер</p>
+            </div>
+            
+            <div class="trailer-container">
+                <div class="trailer-player">
+                    <div class="player-overlay">
+                        <button class="play-btn" id="play-trailer">
+                            <i class="fas fa-play"></i>
+                        </button>
+                        <div class="player-info">
+                            <h4>Официальный трейлер</h4>
+                            <p>Нажмите для воспроизведения</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Встроенное видео -->
+                    <div class="video-wrapper" id="video-wrapper">
+                        <iframe 
+                            src="https://www.youtube.com/embed/zSWdZVtXT7E?rel=0&modestbranding=1"
+                            title="Interstellar Trailer"
+                            frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                            allowfullscreen>
+                        </iframe>
+                        <button class="close-video" id="close-video">
+                            <i class="fas fa-times"></i>
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="trailer-info">
+                    <h3>Музыка, которая заставляет вселенную звучать</h3>
+                    <p>Саундтрек Ханса Циммера к "Интерстеллару" стал культовым. Органные партии, написанные специально для фильма, создают ощущение космического масштаба и человеческой хрупкости одновременно.</p>
+                    
+                    <div class="trailer-stats">
+                        <div class="trailer-stat">
+                            <div class="stat-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div>
+                                <div class="stat-value">2:49</div>
+                                <div class="stat-label">Длина трейлера</div>
+                            </div>
+                        </div>
+                        
+                        <div class="trailer-stat">
+                            <div class="stat-icon">
+                                <i class="fas fa-eye"></i>
+                            </div>
+                            <div>
+                                <div class="stat-value">100M+</div>
+                                <div class="stat-label">Просмотров</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Где посмотреть -->
+    <section id="watch" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Начните путешествие</h2>
+                <p class="section-subtitle">Доступно на популярных платформах</p>
+            </div>
+            
+            <div class="platforms-grid">
+                <a href="https://www.kinopoisk.ru/film/258687/" class="platform-card" target="_blank">
+                    <div class="platform-icon">
+                        <i class="fas fa-film"></i>
+                    </div>
+                    <h4>Кинопоиск</h4>
+                    <p>Просмотр с подпиской</p>
+                </a>
+                
+                <a href="https://www.ivi.ru/watch/109005" class="platform-card" target="_blank">
+                    <div class="platform-icon">
+                        <i class="fas fa-play-circle"></i>
+                    </div>
+                    <h4>IVI</h4>
+                    <p>Аренда или подписка</p>
+                </a>
+                
+                <a href="https://okko.tv/movie/interstellar" class="platform-card" target="_blank">
+                    <div class="platform-icon">
+                        <i class="fas fa-tv"></i>
+                    </div>
+                    <h4>Okko</h4>
+                    <p>В каталоге подписки</p>
+                </a>
+                
+                <a href="https://wink.ru/" class="platform-card" target="_blank">
+                    <div class="platform-icon">
+                        <i class="fas fa-video"></i>
+                    </div>
+                    <h4>Wink</h4>
+                    <p>Доступно в подписке</p>
+                </a>
+            </div>
+            
+            <div class="quote-box">
+                <div class="quote-icon">
+                    <i class="fas fa-quote-left"></i>
+                </div>
+                <p class="quote-text">
+                    Мы рождены, чтобы быть исследователями. Эта черта в нашей ДНК. 
+                    Мы всегда искали то, что находится за следующим холмом.
+                </p>
+                <p class="quote-author">— Кристофер Нолан</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="logo">
+                        <div class="logo-icon">⟁</div>
+                        <span class="logo-text">INTERSTELLAR</span>
+                    </div>
+                    <p>Кинематографическое путешествие через пространство и время</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Ссылки</h4>
+                    <a href="#about">О фильме</a>
+                    <a href="#characters">Персонажи</a>
+                    <a href="#science">Наука</a>
+                    <a href="#trailer">Трейлер</a>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Ресурсы</h4>
+                    <a href="https://www.warnerbros.com/movies/interstellar" target="_blank">Warner Bros.</a>
+                    <a href="https://www.imdb.com/title/tt0816692/" target="_blank">IMDb</a>
+                    <a href="https://www.rottentomatoes.com/m/interstellar_2014" target="_blank">Rotten Tomatoes</a>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Контакты</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-vk"></i></a>
+                        <a href="#"><i class="fab fa-telegram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2023 Interstellar Fan Site. Все права на фильм принадлежат Warner Bros. Pictures и Paramount Pictures.</p>
+                <p>Этот сайт создан для образовательных целей и является фанатским проектом.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Скрипты -->
+    <script src="script.js"></script>
+</body>
+</html>
